@@ -66,3 +66,9 @@ title и description, canonical, Open Graph с картинкой для каж�
 - Переменные: `NEXT_PUBLIC_SITE_URL` = https://ваш-домен, `NODE_VERSION` = 22
 
 Каждый коммит в ветку main публикуется автоматически. Папку `out/` можно так же загрузить на любой обычный хостинг.
+
+## Cloudflare Workers (если панель создала Worker, а не Pages)
+Настройки лежат в `wrangler.jsonc`: раздаётся папка `out/`.
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy`
+- Переменные сборки (Settings → Build → Variables): `NEXT_PUBLIC_SITE_URL`, `NODE_VERSION=22`
