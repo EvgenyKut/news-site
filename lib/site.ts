@@ -5,7 +5,7 @@ export const site = {
   title: "Сводка: новости и разборы о технологиях",
   description:
     "Понятные разборы о технологиях, безопасности и гаджетах: что происходит, почему это важно и что с этим делать.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://example.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://apexnovatech.com").replace(/\/$/, ""),
 };
 
 export const categories = [
